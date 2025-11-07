@@ -1,0 +1,36 @@
+version: 1
+
+project:
+  title: "LIGO Gravitational Wave Detection"
+  description: "STAT 159/259 Homework 3 — From Notebooks to Research Packages, Part II"
+  authors:
+    - name: "Nixon Tan"
+      affiliation: "UC Berkeley"
+  license: MIT
+  version: "0.1.0"
+
+site:
+  title: "LIGO Research Package"
+  nav:
+    - title: "Home"
+      url: ./index.qmd
+    - title: "Notebook"
+      url: ./LOSC_Event_tutorial.ipynb
+
+options:
+  logo: figures/GW150914.png
+  favicon: figures/GW150914.png
+  use_binder_button: true
+  use_repository_button: true
+  use_issues_button: true
+
+repository:
+  url: "https://github.com/nixontan999/hw3-nixontan999"
+  path_to_book: "."
+  branch: main
+
+binder:
+  binderhub_url: "https://mybinder.org"
+  repo: "nixontan999/hw3-nixontan999"
+  branch: main
+

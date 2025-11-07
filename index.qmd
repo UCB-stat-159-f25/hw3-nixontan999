@@ -1,0 +1,19 @@
+# LIGO Gravitational Wave Detection Tutorial
+
+Welcome!  
+This site contains my work for **STAT 159/259 Homework 3**, where I turn the LIGO Gravitational Wave Detection Notebook into a reproducible research package.
+
+- **Installable Package:** `ligotools`
+- **Unit Tests:** for `readligo.py` and `utils.py`
+- **Audio Files:** Generated gravitational wave sounds
+- **Figures:** Plots from the notebook
+
+You can launch the interactive notebook below on Binder:
+
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/nixontan999/hw3-nixontan999/main?filepath=LOSC_Event_tutorial.ipynb)
+
+---
+
+```{include} LOSC_Event_tutorial.ipynb
+:relative-docs: docs/
+:relative-images:
